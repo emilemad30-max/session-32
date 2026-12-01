@@ -1,0 +1,37 @@
+.bod{
+    /* background-image: url(home-bg.jpg); */
+    background-image: url(./img/home-bg.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.par{
+    /* background-color: rgba(252, 249, 73, 0.11); */
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.parent{
+    width: 400px;
+    height: 400px;
+    text-align: center;
+    padding-top: 15%;
+}
+.h{
+    font-size: 35px;
+    padding-bottom: 30px;
+    /* color:rgb(16, 37, 66, 0.95); */
+    color: black;
+    font-weight: 700px;
+    text-shadow: 0 1px 8px rgb(255, 255, 255, 0.75);
+}
+.but{
+    padding: 5px 10px;
+    color: white;
+    background-color:black;
+    border: 2px rgb(255, 255, 255) solid;
+    text-shadow: 0 1px 8px rgb(255, 255, 255, 0.75);
+    border-radius: 6px;
+    font-weight: 700px;
+}
